@@ -1,0 +1,1 @@
+![LogoBearbeitet](https://github.com/user-attachments/assets/03fba6de-85a3-45bf-b12d-de274c58563a)
