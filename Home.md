@@ -2,4 +2,4 @@
 
 ## Wikilinks
 
-* Tools
+* [Tools](https://github.com/exiled674/SEP-ParIT/wiki/Tools)
