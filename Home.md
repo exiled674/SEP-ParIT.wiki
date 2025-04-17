@@ -12,5 +12,6 @@
 * [Figma](https://www.figma.com/design/PKXolzTU8OgWO2NQe8yzKT/SEP?t=qIlOT4pyHpzGJHzF-1)
 * [Risikomanagement](https://docs.google.com/document/d/1cSACI3D2aqiYTMUTD2U7K7x43UwQr9E1l5Gu9qgcRfk/edit?tab=t.0)
 
-## Diagramme
+## Anforderungen
 * [UseCase]
+* [User Stories](https://docs.google.com/spreadsheets/d/1a-AOXw4xlcd9Zl1qgFXR-m362Dpn58jZ6aK0YQr28ko/edit?gid=0#gid=0)
