@@ -6,3 +6,4 @@
 * Whatsapp
 * GoogleDocs
 * LucidCharts
+* Outlook Kalender
