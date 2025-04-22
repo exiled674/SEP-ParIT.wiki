@@ -1,1 +1,2 @@
-Jour Fixe:
+# Jour Fixe:
+[23.04.2025](https://docs.google.com/presentation/d/1kHeLzUAkM8-IID-5Qn89MqCTvD6g2w77dtJmDauAoBM/edit?usp=sharing)
